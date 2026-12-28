@@ -1,0 +1,343 @@
+{
+ "shiki": {
+  "kihon": {
+   "sheet": "rei",
+   "shiki": "=VLOOKUP(E2,A2:C6,3,FALSE)",
+   "kekka": "150",
+   "modori": "=VLOOKUP(E2,A2:C6,3,FALSE)"
+  },
+  "kihon_mei": {
+   "sheet": "rei",
+   "shiki": "=VLOOKUP(E2,A2:C6,2,FALSE)",
+   "kekka": "バナナ",
+   "modori": "=VLOOKUP(E2,A2:C6,2,FALSE)"
+  },
+  "na": {
+   "sheet": "rei",
+   "shiki": "=VLOOKUP(\"Z-999\",A2:C6,3,FALSE)",
+   "kekka": "#N/A",
+   "modori": "=VLOOKUP(\"Z-999\",A2:C6,3,FALSE)"
+  },
+  "ref": {
+   "sheet": "rei",
+   "shiki": "=VLOOKUP(E2,A2:C6,4,FALSE)",
+   "kekka": "#REF!",
+   "modori": "=VLOOKUP(E2,A2:C6,4,FALSE)"
+  },
+  "value": {
+   "sheet": "rei",
+   "shiki": "=VLOOKUP(E2,A2:C6,0,FALSE)",
+   "kekka": "#VALUE!",
+   "modori": "=VLOOKUP(E2,A2:C6,0,FALSE)"
+  },
+  "name": {
+   "sheet": "rei",
+   "shiki": "=VLOOKUP(りんご,B2:C6,2,FALSE)",
+   "kekka": "#NAME?",
+   "modori": "=VLOOKUP(りんご,B2:C6,2,FALSE)"
+  },
+  "hidari_ng": {
+   "sheet": "rei",
+   "shiki": "=VLOOKUP(\"みかん\",A2:C6,3,FALSE)",
+   "kekka": "#N/A",
+   "modori": "=VLOOKUP(\"みかん\",A2:C6,3,FALSE)"
+  },
+  "hidari_ok": {
+   "sheet": "rei",
+   "shiki": "=VLOOKUP(\"みかん\",B2:C6,2,FALSE)",
+   "kekka": "80",
+   "modori": "=VLOOKUP(\"みかん\",B2:C6,2,FALSE)"
+  },
+  "wild_hoshi": {
+   "sheet": "rei",
+   "shiki": "=VLOOKUP(\"ぶ*\",B2:C6,2,FALSE)",
+   "kekka": "480",
+   "modori": "=VLOOKUP(\"ぶ*\",B2:C6,2,FALSE)"
+  },
+  "wild_hatena": {
+   "sheet": "rei",
+   "shiki": "=VLOOKUP(\"も?\",B2:C6,2,FALSE)",
+   "kekka": "300",
+   "modori": "=VLOOKUP(\"も?\",B2:C6,2,FALSE)"
+  },
+  "narabi_shoryaku": {
+   "sheet": "rei",
+   "shiki": "=VLOOKUP(\"D-400\",A2:C6,3)",
+   "kekka": "480",
+   "modori": "=VLOOKUP(\"D-400\",A2:C6,3)"
+  },
+  "retsu_zentai": {
+   "sheet": "rei",
+   "shiki": "=VLOOKUP(A:A,A:C,2,FALSE)",
+   "kekka": "#N/A",
+   "modori": "=VLOOKUP(A:A,A:C,2,FALSE)"
+  },
+  "xlookup": {
+   "sheet": "rei",
+   "shiki": "=XLOOKUP(\"B-200\",A2:A6,C2:C6)",
+   "kekka": "#NAME?",
+   "modori": "=XLOOKUP(\"B-200\",A2:A6,C2:C6)"
+  },
+  "bara_d": {
+   "sheet": "bara",
+   "shiki": "=VLOOKUP(\"D-400\",A2:C6,3)",
+   "kekka": "120",
+   "modori": "=VLOOKUP(\"D-400\",A2:C6,3)"
+  },
+  "bara_b": {
+   "sheet": "bara",
+   "shiki": "=VLOOKUP(\"B-200\",A2:C6,3)",
+   "kekka": "#N/A",
+   "modori": "=VLOOKUP(\"B-200\",A2:C6,3)"
+  },
+  "bara_d_true": {
+   "sheet": "bara",
+   "shiki": "=VLOOKUP(\"D-400\",A2:C6,3,TRUE)",
+   "kekka": "120",
+   "modori": "=VLOOKUP(\"D-400\",A2:C6,3,TRUE)"
+  },
+  "bara_d_false": {
+   "sheet": "bara",
+   "shiki": "=VLOOKUP(\"D-400\",A2:C6,3,FALSE)",
+   "kekka": "480",
+   "modori": "=VLOOKUP(\"D-400\",A2:C6,3,FALSE)"
+  },
+  "bara_b_false": {
+   "sheet": "bara",
+   "shiki": "=VLOOKUP(\"B-200\",A2:C6,3,FALSE)",
+   "kekka": "80",
+   "modori": "=VLOOKUP(\"B-200\",A2:C6,3,FALSE)"
+  },
+  "ten_69": {
+   "sheet": "ten",
+   "shiki": "=VLOOKUP(69,A2:B4,2,TRUE)",
+   "kekka": "C",
+   "modori": "=VLOOKUP(69,A2:B4,2,TRUE)"
+  },
+  "ten_85": {
+   "sheet": "ten",
+   "shiki": "=VLOOKUP(85,A2:B4,2,TRUE)",
+   "kekka": "B",
+   "modori": "=VLOOKUP(85,A2:B4,2,TRUE)"
+  },
+  "ten_89": {
+   "sheet": "ten",
+   "shiki": "=VLOOKUP(89,A2:B4,2,TRUE)",
+   "kekka": "B",
+   "modori": "=VLOOKUP(89,A2:B4,2,TRUE)"
+  },
+  "ten_90": {
+   "sheet": "ten",
+   "shiki": "=VLOOKUP(90,A2:B4,2,TRUE)",
+   "kekka": "A",
+   "modori": "=VLOOKUP(90,A2:B4,2,TRUE)"
+  },
+  "ten_100": {
+   "sheet": "ten",
+   "shiki": "=VLOOKUP(100,A2:B4,2,TRUE)",
+   "kekka": "A",
+   "modori": "=VLOOKUP(100,A2:B4,2,TRUE)"
+  },
+  "ten_minus": {
+   "sheet": "ten",
+   "shiki": "=VLOOKUP(-5,A2:B4,2,TRUE)",
+   "kekka": "#N/A",
+   "modori": "=VLOOKUP(-5,A2:B4,2,TRUE)"
+  },
+  "ten_85_false": {
+   "sheet": "ten",
+   "shiki": "=VLOOKUP(85,A2:B4,2,FALSE)",
+   "kekka": "#N/A",
+   "modori": "=VLOOKUP(85,A2:B4,2,FALSE)"
+  },
+  "moji_suuchi": {
+   "sheet": "moji",
+   "shiki": "=VLOOKUP(200,A2:B4,2,FALSE)",
+   "kekka": "#N/A",
+   "modori": "=VLOOKUP(200,A2:B4,2,FALSE)"
+  },
+  "moji_moji": {
+   "sheet": "moji",
+   "shiki": "=VLOOKUP(\"200\",A2:B4,2,FALSE)",
+   "kekka": "鈴木",
+   "modori": "=VLOOKUP(\"200\",A2:B4,2,FALSE)"
+  },
+  "kuhaku_ng": {
+   "sheet": "kuhaku",
+   "shiki": "=VLOOKUP(\"りんご\",A2:B3,2,FALSE)",
+   "kekka": "#N/A",
+   "modori": "=VLOOKUP(\"りんご\",A2:B3,2,FALSE)"
+  },
+  "kuhaku_ok": {
+   "sheet": "kuhaku",
+   "shiki": "=VLOOKUP(\"みかん\",A2:B3,2,FALSE)",
+   "kekka": "80",
+   "modori": "=VLOOKUP(\"みかん\",A2:B3,2,FALSE)"
+  }
+ },
+ "copy": [
+  {
+   "gyo": 2,
+   "code": "A-100",
+   "nashi_shiki": "=VLOOKUP(E2,A2:C6,3,FALSE)",
+   "nashi": "120",
+   "ari_shiki": "=VLOOKUP(E2,$A$2:$C$6,3,FALSE)",
+   "ari": "120"
+  },
+  {
+   "gyo": 3,
+   "code": "C-300",
+   "nashi_shiki": "=VLOOKUP(E3,A3:C7,3,FALSE)",
+   "nashi": "150",
+   "ari_shiki": "=VLOOKUP(E3,$A$2:$C$6,3,FALSE)",
+   "ari": "150"
+  },
+  {
+   "gyo": 4,
+   "code": "E-500",
+   "nashi_shiki": "=VLOOKUP(E4,A4:C8,3,FALSE)",
+   "nashi": "300",
+   "ari_shiki": "=VLOOKUP(E4,$A$2:$C$6,3,FALSE)",
+   "ari": "300"
+  },
+  {
+   "gyo": 5,
+   "code": "A-100",
+   "nashi_shiki": "=VLOOKUP(E5,A5:C9,3,FALSE)",
+   "nashi": "#N/A",
+   "ari_shiki": "=VLOOKUP(E5,$A$2:$C$6,3,FALSE)",
+   "ari": "120"
+  }
+ ],
+ "hyo": {
+  "rei": [
+   [
+    "商品コード",
+    "商品名",
+    "単価"
+   ],
+   [
+    "A-100",
+    "りんご",
+    "120"
+   ],
+   [
+    "B-200",
+    "みかん",
+    "80"
+   ],
+   [
+    "C-300",
+    "バナナ",
+    "150"
+   ],
+   [
+    "D-400",
+    "ぶどう",
+    "480"
+   ],
+   [
+    "E-500",
+    "もも",
+    "300"
+   ]
+  ],
+  "bara": [
+   [
+    "商品コード",
+    "商品名",
+    "単価"
+   ],
+   [
+    "C-300",
+    "バナナ",
+    "150"
+   ],
+   [
+    "A-100",
+    "りんご",
+    "120"
+   ],
+   [
+    "E-500",
+    "もも",
+    "300"
+   ],
+   [
+    "B-200",
+    "みかん",
+    "80"
+   ],
+   [
+    "D-400",
+    "ぶどう",
+    "480"
+   ]
+  ],
+  "ten": [
+   [
+    "点数",
+    "評価"
+   ],
+   [
+    "0",
+    "C"
+   ],
+   [
+    "70",
+    "B"
+   ],
+   [
+    "90",
+    "A"
+   ]
+  ],
+  "moji": [
+   [
+    "社員番号",
+    "名前"
+   ],
+   [
+    "100",
+    "佐藤"
+   ],
+   [
+    "200",
+    "鈴木"
+   ],
+   [
+    "300",
+    "高橋"
+   ]
+  ],
+  "kuhaku": [
+   [
+    "商品名",
+    "単価"
+   ],
+   [
+    "りんご ",
+    "120"
+   ],
+   [
+    "みかん",
+    "80"
+   ]
+  ]
+ },
+ "moji_retsu": {
+  "rei": [],
+  "bara": [],
+  "ten": [],
+  "moji": [
+   1
+  ],
+  "kuhaku": []
+ },
+ "excel": {
+  "version": "16.0",
+  "build": "19127.0",
+  "seihin": "Microsoft Office Home and Business 2016"
+ },
+ "hi": "2026-12-25"
+}

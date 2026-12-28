@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VLOOKUP 関数の公式ヘルプを読む｜公式が読める</title>
+<meta name="description" content="Excel の VLOOKUP 関数の公式ヘルプを、ふつうの言葉と1つの例で読み直します。式の結果は実際の Excel で確かめています。">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<main>
+<p class="kicker"><a href="../">公式が読める</a></p>
+<h1>VLOOKUP 関数の公式ヘルプを読む</h1>
+<p class="lead">VLOOKUP の公式ヘルプは、言葉が難しくて途中で止まりがちです。</p>
+<p>このページでは、公式ヘルプの中身を、ふつうの言葉と1つの例で読み直します。</p>
+<p><a class="soto" href="https://support.microsoft.com/ja-jp/excel/functions/vlookup-function">公式ヘルプ「VLOOKUP 関数」を開く</a></p>
+<p>式の結果は、Windows 版の Excel 2016 で確かめた物です。新しい版では確かめていません。</p>
+
+<h2>ひとことで言うと</h2>
+<p>表の左端の列から値を探して、見つかった行の、指定した列の値を持ってくる関数です。</p>
+<p>商品コードから単価を出す、社員番号から名前を出す、といった時に使います。</p>
+
+<h2>例の表</h2>
+<p>次の表を使います。E2 に商品コードを入れると、F2 に単価が出るようにします。</p>
+<div class="scroll">
+<table class="sheet">
+<thead><tr><th></th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+</tr></thead>
+<tbody>
+<tr><th>1</th>
+<td>商品コード</td>
+<td>商品名</td>
+<td>単価</td>
+</tr>
+<tr><th>2</th>
+<td>A-100</td>
+<td>りんご</td>
+<td class="su">120</td>
+</tr>
+<tr><th>3</th>
+<td>B-200</td>
+<td>みかん</td>
+<td class="su">80</td>
+</tr>
+<tr><th>4</th>
+<td>C-300</td>
+<td>バナナ</td>
+<td class="su">150</td>
+</tr>
+<tr><th>5</th>
+<td>D-400</td>
+<td>ぶどう</td>
+<td class="su">480</td>
+</tr>
+<tr><th>6</th>
+<td>E-500</td>
+<td>もも</td>
+<td class="su">300</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>E2 には「C-300」と入れてあります。F2 に入れる式は次のとおりです。</p>
+<pre class="shiki"><code>=VLOOKUP(E2,A2:C6,3,FALSE)</code></pre>
+<p>結果は <span class="kekka">150</span> です。C-300 の行の、3列目の値が返りました。</p>
+
+<h2>4つの引数を読む</h2>
+<p>公式ヘルプの「構文」には、こう書いてあります。</p>
+<pre class="shiki"><code>VLOOKUP(検索値, 範囲, 列番号, [検索の型])</code></pre>
+<p>かっこの中の4つを「引数」と呼びます。例の式に当てはめると、次のようになります。</p>
+<div class="scroll">
+<table class="hyo">
+<thead><tr><th>公式の呼び名</th><th>ふつうの言葉で</th><th>例では</th></tr></thead>
+<tbody>
+<tr><td>検索値<small>lookup_value</small></td><td>探したい値</td><td><code>E2</code></td></tr>
+<tr><td>範囲<small>table_array</small></td><td>探す表。探したい値は左端の列に置く</td><td><code>A2:C6</code></td></tr>
+<tr><td>列番号<small>col_index_num</small></td><td>表の左から何列目の値を持ってくるか</td><td><code>3</code></td></tr>
+<tr><td>検索の型<small>range_lookup</small></td><td>FALSE はぴったり同じ値だけ。TRUE は近い値でもよい</td><td><code>FALSE</code></td></tr>
+</tbody>
+</table>
+</div>
+<p>公式ヘルプの説明の文には、英語の呼び名も出てきます。</p>
+<p>table_array や「テーブル配列」は範囲の事、lookup_value は検索値の事です。</p>
+
+<h2>詰まりやすい所</h2>
+
+<h3>4つ目を省くと「近い値でもよい」になる</h3>
+<p>公式ヘルプには、4つ目を省くと TRUE として扱う、とあります。TRUE は「近い値でもよい」という探し方です。</p>
+<p>コードや名前で探す時に省くと、違う行の値が返る事があります。行の並びをばらばらにした表で試します。</p>
+<div class="scroll">
+<table class="sheet">
+<thead><tr><th></th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+</tr></thead>
+<tbody>
+<tr><th>1</th>
+<td>商品コード</td>
+<td>商品名</td>
+<td>単価</td>
+</tr>
+<tr><th>2</th>
+<td>C-300</td>
+<td>バナナ</td>
+<td class="su">150</td>
+</tr>
+<tr><th>3</th>
+<td>A-100</td>
+<td>りんご</td>
+<td class="su">120</td>
+</tr>
+<tr><th>4</th>
+<td>E-500</td>
+<td>もも</td>
+<td class="su">300</td>
+</tr>
+<tr><th>5</th>
+<td>B-200</td>
+<td>みかん</td>
+<td class="su">80</td>
+</tr>
+<tr><th>6</th>
+<td>D-400</td>
+<td>ぶどう</td>
+<td class="su">480</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul class="tameshi">
+<li><code>=VLOOKUP(&quot;D-400&quot;,A2:C6,3)</code><span>結果は <span class="kekka">120</span>　正しい単価は 480</span></li>
+<li><code>=VLOOKUP(&quot;B-200&quot;,A2:C6,3)</code><span>結果は <span class="kekka err">#N/A</span>　正しい単価は 80</span></li>
+<li><code>=VLOOKUP(&quot;D-400&quot;,A2:C6,3,FALSE)</code><span>結果は <span class="kekka">480</span>　正しい単価は 480</span></li>
+</ul>
+<p>1つ目は、エラーにならずに違う値が返っています。</p>
+<p>コードや名前で探す時は、4つ目に FALSE を書いてください。</p>
+
+<h3>探したい値は表の左端の列に置く</h3>
+<p>VLOOKUP が探すのは、範囲の左端の列だけです。</p>
+<p>例の表で、商品名から単価を出してみます。範囲を A 列から始めると、エラーになります。</p>
+<pre class="shiki"><code>=VLOOKUP(&quot;みかん&quot;,A2:C6,3,FALSE)</code></pre>
+<p>結果は <span class="kekka err">#N/A</span> です。A 列に「みかん」は無いからです。</p>
+<p>商品名は B 列にあるので、範囲を B 列から始めます。列番号も、B 列を1列目として数え直します。</p>
+<pre class="shiki"><code>=VLOOKUP(&quot;みかん&quot;,B2:C6,2,FALSE)</code></pre>
+<p>結果は <span class="kekka">80</span> です。</p>
+<p>左端の列より左にある値は取れません。例の表のままでは、商品名から商品コードは出せません。</p>
+
+<h3>TRUE の使いどころ</h3>
+<p>TRUE は「70点以上なら B」のような、区切りの表で使います。左端の列は、小さい順に並べておきます。</p>
+<div class="scroll">
+<table class="sheet">
+<thead><tr><th></th>
+<th>A</th>
+<th>B</th>
+</tr></thead>
+<tbody>
+<tr><th>1</th>
+<td>点数</td>
+<td>評価</td>
+</tr>
+<tr><th>2</th>
+<td class="su">0</td>
+<td>C</td>
+</tr>
+<tr><th>3</th>
+<td class="su">70</td>
+<td>B</td>
+</tr>
+<tr><th>4</th>
+<td class="su">90</td>
+<td>A</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul class="tameshi">
+<li><code>=VLOOKUP(69,A2:B4,2,TRUE)</code><span>結果は <span class="kekka">C</span></span></li>
+<li><code>=VLOOKUP(85,A2:B4,2,TRUE)</code><span>結果は <span class="kekka">B</span></span></li>
+<li><code>=VLOOKUP(89,A2:B4,2,TRUE)</code><span>結果は <span class="kekka">B</span></span></li>
+<li><code>=VLOOKUP(90,A2:B4,2,TRUE)</code><span>結果は <span class="kekka">A</span></span></li>
+<li><code>=VLOOKUP(-5,A2:B4,2,TRUE)</code><span>結果は <span class="kekka err">#N/A</span></span></li>
+</ul>
+<p>公式ヘルプは、TRUE の時は最も近い値を探す、と説明しています。試すと、89 は 90 に近いのに B でした。</p>
+<p>結果の出た4つの式では、探した値を超えない点数のうち、いちばん大きい行が選ばれています。</p>
+<p>表のいちばん小さい点数より小さい値を探すと、#N/A になりました。</p>
+
+<h3>エラーの読み方</h3>
+<p>公式ヘルプの「よくある問題」の表を、例の表で実際に出してみます。</p>
+<ul class="tameshi">
+<li><span><span class="kekka err">#N/A</span>　探した値が見つからない</span><code>=VLOOKUP(&quot;Z-999&quot;,A2:C6,3,FALSE)</code></li>
+<li><span><span class="kekka err">#REF!</span>　列番号が、範囲の列の数より大きい</span><code>=VLOOKUP(E2,A2:C6,4,FALSE)</code></li>
+<li><span><span class="kekka err">#VALUE!</span>　列番号が 1 より小さい</span><code>=VLOOKUP(E2,A2:C6,0,FALSE)</code></li>
+<li><span><span class="kekka err">#NAME?</span>　文字を " " で囲んでいない</span><code>=VLOOKUP(りんご,B2:C6,2,FALSE)</code></li>
+</ul>
+<p>#VALUE! の所は、公式ヘルプでは、table_array が 1 未満の時に出ると書かれています。列番号の事として読むと、上の結果と合います。</p>
+<p>#N/A は、値が同じに見える時にも出ます。2つの表で試します。</p>
+<p>1つ目は、番号が文字として入っている表です。A 列の番号は、数値ではなく文字です。</p>
+<div class="scroll">
+<table class="sheet">
+<thead><tr><th></th>
+<th>A</th>
+<th>B</th>
+</tr></thead>
+<tbody>
+<tr><th>1</th>
+<td>社員番号</td>
+<td>名前</td>
+</tr>
+<tr><th>2</th>
+<td>100</td>
+<td>佐藤</td>
+</tr>
+<tr><th>3</th>
+<td>200</td>
+<td>鈴木</td>
+</tr>
+<tr><th>4</th>
+<td>300</td>
+<td>高橋</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul class="tameshi">
+<li><code>=VLOOKUP(200,A2:B4,2,FALSE)</code><span>結果は <span class="kekka err">#N/A</span>　数値の 200 で探した</span></li>
+<li><code>=VLOOKUP(&quot;200&quot;,A2:B4,2,FALSE)</code><span>結果は <span class="kekka">鈴木</span>　" " で囲んで、文字の 200 で探した</span></li>
+</ul>
+<p>2つ目は、A2 の「りんご」の後ろに、空白が1つ入っている表です。見た目では分かりません。</p>
+<div class="scroll">
+<table class="sheet">
+<thead><tr><th></th>
+<th>A</th>
+<th>B</th>
+</tr></thead>
+<tbody>
+<tr><th>1</th>
+<td>商品名</td>
+<td>単価</td>
+</tr>
+<tr><th>2</th>
+<td>りんご</td>
+<td class="su">120</td>
+</tr>
+<tr><th>3</th>
+<td>みかん</td>
+<td class="su">80</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul class="tameshi">
+<li><code>=VLOOKUP(&quot;りんご&quot;,A2:B3,2,FALSE)</code><span>結果は <span class="kekka err">#N/A</span>　空白の分だけ、文字が違う</span></li>
+</ul>
+<p>公式ヘルプも、数値を文字として保存しない事と、余分な空白を取る事を勧めています。</p>
+<p>公式ヘルプには #SPILL! の説明もあります。検索値に列全体を渡した時に出る、という内容です。</p>
+<p>手元の Excel 2016 では、同じ式を入れても #SPILL! にはなりませんでした。新しい版でどう出るかは、確かめていません。</p>
+
+<h3>下にコピーするなら範囲に $ を付ける</h3>
+<p>公式ヘルプの「ベスト プラクティス」に、range_lookup に絶対参照を使う、という行があります。range_lookup は、4つ目の「検索の型」の呼び名です。</p>
+<p>ところが、その行の理由に書かれているのは、探す範囲の話です。このページでは、$ を付けるのは2つ目の「範囲」だと読みました。</p>
+<p>$ を付けて、式をコピーしても場所がずれないようにする書き方を、絶対参照と呼びます。</p>
+<p>例の表で、E2 から E5 に探すコードを並べ、F2 の式を下にコピーして比べます。</p>
+<div class="scroll">
+<table class="hyo">
+<thead><tr><th>行</th><th>探すコード</th><th>$ なし</th><th>$ あり</th></tr></thead>
+<tbody>
+<tr><td>2</td><td>A-100</td><td><span class="kekka">120</span></td><td><span class="kekka">120</span></td></tr>
+<tr><td>3</td><td>C-300</td><td><span class="kekka">150</span></td><td><span class="kekka">150</span></td></tr>
+<tr><td>4</td><td>E-500</td><td><span class="kekka">300</span></td><td><span class="kekka">300</span></td></tr>
+<tr><td>5</td><td>A-100</td><td><span class="kekka err">#N/A</span></td><td><span class="kekka">120</span></td></tr>
+</tbody>
+</table>
+</div>
+<p>$ なしの5行目は、式が次のように変わっていました。範囲が下にずれて、A-100 の行が外れています。</p>
+<pre class="shiki"><code>=VLOOKUP(E5,A5:C9,3,FALSE)</code></pre>
+<p>$ を付けた式は、5行目でも範囲が変わりません。</p>
+<pre class="shiki"><code>=VLOOKUP(E5,$A$2:$C$6,3,FALSE)</code></pre>
+
+<h3>文字の一部で探す</h3>
+<p>4つ目が FALSE の時は、検索値に2つの記号が使えます。</p>
+<ul>
+<li>* は、何文字でもよい</li>
+<li>? は、1文字</li>
+</ul>
+<ul class="tameshi">
+<li><code>=VLOOKUP(&quot;ぶ*&quot;,B2:C6,2,FALSE)</code><span>結果は <span class="kekka">480</span>　「ぶどう」の単価</span></li>
+<li><code>=VLOOKUP(&quot;も?&quot;,B2:C6,2,FALSE)</code><span>結果は <span class="kekka">300</span>　「もも」の単価</span></li>
+</ul>
+<p>* や ? そのものを探す時は、前に ~ を付けると公式ヘルプにあります。これは手元では試していません。</p>
+
+<h2>新しい Excel には XLOOKUP がある</h2>
+<p>公式ヘルプは、冒頭で XLOOKUP という別の関数を勧めています。</p>
+<p>公式ヘルプの説明を読むと、このページで見た「左端の列の決まり」と「4つ目の書き忘れ」で困りにくい関数のようです。</p>
+<p>XLOOKUP の公式ヘルプには、Excel 2016 と Excel 2019 では使えないとあります。手元の Excel 2016 でも <span class="kekka err">#NAME?</span> になり、試せていません。</p>
+<p><a class="soto" href="https://support.microsoft.com/ja-jp/excel/functions/xlookup-function">公式ヘルプ「XLOOKUP 関数」を開く</a></p>
+
+<details>
+<summary>このページの確かめ方</summary>
+<ul>
+<li>読んだのは、Microsoft サポートの「VLOOKUP 関数」の日本語版と英語版です。読んだ日は 2026年12月25日 です。</li>
+<li>式と結果は、同じ日に Windows 版の Excel 2016 で計算しました。</li>
+<li>製品は Microsoft Office Home and Business 2016、バージョンは 16.0、ビルドは 19127 です。</li>
+<li>XLOOKUP の無い版です。新しい版では、結果や表示が変わる事があります。</li>
+<li>公式ヘルプの文章は写していません。引いたのは、構文と、引数の呼び名と、見出しの短い言葉だけです。</li>
+</ul>
+</details>
+</main>
+<footer>
+<p>個人が作っている非公式の解説です。Microsoft とは関係がありません。</p>
+<p>Microsoft、Excel は、マイクロソフト グループの企業の商標です。</p>
+</footer>
+</body>
+</html>

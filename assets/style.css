@@ -1,0 +1,118 @@
+/* 公式が読める：1列・スマホ幅が基本。外から読み込む物（フォント・スクリプト）は無い。 */
+:root {
+  --ji: #1f2328;
+  --usui: #4b5563;
+  --sen: #d0d7de;
+  --men: #f6f8fa;
+  --link: #0b57d0;
+  --kekka: #0f5132;
+  --kekka-men: #e8f5ee;
+  --err: #8a1c1c;
+  --err-men: #fdeeee;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  color: var(--ji);
+  background: #ffffff;
+  font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", "Yu Gothic UI", Meiryo, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+main, footer {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+main { padding-top: 16px; padding-bottom: 32px; }
+h1 { font-size: 26px; line-height: 1.4; margin: 8px 0 16px; }
+h2 { font-size: 21px; line-height: 1.4; margin: 48px 0 12px; padding-top: 16px; border-top: 1px solid var(--sen); }
+h3 { font-size: 18px; line-height: 1.5; margin: 36px 0 8px; }
+p { margin: 0 0 16px; }
+ul { margin: 0 0 16px; padding-left: 1.4em; }
+li { margin: 0 0 8px; }
+a { color: var(--link); }
+.kicker { margin: 0; font-size: 16px; }
+.kicker a, .soto, .list a {
+  display: inline-block;
+  min-height: 40px;
+  padding: 8px 0;
+}
+.lead { font-size: 17px; }
+.list { list-style: none; padding-left: 0; }
+.list li { border-bottom: 1px solid var(--sen); margin: 0; }
+.list a { display: block; padding: 12px 0; font-size: 17px; }
+
+/* 式 */
+pre.shiki {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  background: var(--men);
+  border: 1px solid var(--sen);
+  border-radius: 6px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 16px;
+  line-height: 1.6;
+}
+code {
+  font-family: Consolas, "SFMono-Regular", Menlo, monospace;
+  font-size: 16px;
+}
+code { overflow-wrap: anywhere; }
+/* 式と結果を縦に積む（スマホ幅で結果が画面の外に出ないように） */
+.tameshi { list-style: none; padding-left: 0; }
+.tameshi li {
+  margin: 0 0 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--sen);
+  border-radius: 6px;
+}
+.tameshi li > code, .tameshi li > span { display: block; }
+.tameshi li > code + span, .tameshi li > span + code { margin-top: 4px; }
+.kekka {
+  display: inline-block;
+  padding: 0 8px;
+  border-radius: 4px;
+  background: var(--kekka-men);
+  color: var(--kekka);
+  font-weight: 700;
+  font-family: Consolas, "SFMono-Regular", Menlo, monospace;
+}
+.kekka.err { background: var(--err-men); color: var(--err); }
+
+/* 表（横にはみ出す時は箱の中だけ動かす） */
+.scroll { overflow-x: auto; margin: 0 0 16px; }
+table { border-collapse: collapse; font-size: 16px; line-height: 1.6; }
+th, td { border: 1px solid var(--sen); padding: 6px 10px; text-align: left; vertical-align: top; }
+thead th { background: var(--men); }
+table.hyo { min-width: 100%; }
+table.hyo td code { white-space: nowrap; overflow-wrap: normal; }
+table.hyo th:last-child { white-space: nowrap; }
+table.hyo small { display: block; color: var(--usui); font-size: 14px; }
+/* シートの形の表 */
+table.sheet th { background: var(--men); color: var(--usui); font-weight: 400; text-align: center; min-width: 2.2em; }
+table.sheet td { background: #ffffff; white-space: nowrap; }
+table.sheet td.su { text-align: right; }
+table.sheet td.ate { background: #fff8db; }
+caption { caption-side: top; text-align: left; font-size: 16px; color: var(--usui); padding: 0 0 4px; }
+
+details {
+  margin: 32px 0 0;
+  border: 1px solid var(--sen);
+  border-radius: 6px;
+  padding: 0 14px;
+}
+summary { min-height: 44px; padding: 10px 0; cursor: pointer; font-weight: 700; }
+details ul { margin-top: 4px; }
+
+footer {
+  padding-top: 16px;
+  padding-bottom: 32px;
+  border-top: 1px solid var(--sen);
+  color: var(--usui);
+  font-size: 16px;
+  line-height: 1.7;
+}
+footer p { margin: 0 0 4px; }

@@ -1,0 +1,9 @@
+# 手元だけの物（公開しない）
+CLAUDE.md
+.claude/
+__pycache__/
+*.pyc
+~$*
+*.tmp
+.env
+.env.*
