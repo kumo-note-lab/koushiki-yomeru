@@ -40,6 +40,34 @@ a { color: var(--link); }
   padding: 8px 0;
 }
 .lead { font-size: 17px; }
+ol { margin: 0 0 16px; padding-left: 1.6em; }
+ol li pre.shiki { margin: 8px 0 0; }
+
+/* 目次 */
+.mokuji {
+  margin: 24px 0 0;
+  padding: 12px 16px 4px;
+  background: var(--men);
+  border: 1px solid var(--sen);
+  border-radius: 6px;
+}
+.mokuji p { margin: 0; font-weight: 700; }
+.mokuji ul { margin: 0; padding-left: 1.2em; }
+.mokuji li { margin: 0; }
+.mokuji a { display: block; min-height: 40px; padding: 6px 0; }
+/* 節の中に置く、その節の小見出しの一覧 */
+.mokuji.ko { margin: 0 0 8px; padding-top: 4px; }
+
+/* 式を言葉にした1文 */
+.iikae {
+  padding: 10px 14px;
+  border-left: 4px solid var(--sen);
+  background: var(--men);
+}
+
+/* 表を2つ並べる（幅が狭い時は縦に積む） */
+.narabi { display: flex; flex-wrap: wrap; gap: 0 24px; align-items: flex-start; }
+.narabi > .scroll { max-width: 100%; }
 .list { list-style: none; padding-left: 0; }
 .list li { border-bottom: 1px solid var(--sen); margin: 0; }
 .list a { display: block; padding: 12px 0; font-size: 17px; }
@@ -61,6 +89,8 @@ code {
   font-size: 16px;
 }
 code { overflow-wrap: anywhere; }
+/* 式は、カンマの後ろでだけ折り返す（語の途中で折れないように） */
+.ku { white-space: nowrap; }
 /* 式と結果を縦に積む（スマホ幅で結果が画面の外に出ないように） */
 .tameshi { list-style: none; padding-left: 0; }
 .tameshi li {
@@ -106,6 +136,9 @@ details {
 }
 summary { min-height: 44px; padding: 10px 0; cursor: pointer; font-weight: 700; }
 details ul { margin-top: 4px; }
+/* 節の途中に置く注 */
+details.chu { margin: 0 0 16px; }
+details.chu summary { font-weight: 400; }
 
 footer {
   padding-top: 16px;

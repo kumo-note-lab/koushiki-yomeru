@@ -1,140 +1,252 @@
-<!-- title: VLOOKUP 関数の公式ヘルプを読む｜公式が読める -->
-<!-- description: Excel の VLOOKUP 関数の公式ヘルプを、ふつうの言葉と1つの例で読み直します。式の結果は実際の Excel で確かめています。 -->
+<!-- title: VLOOKUP関数の使い方｜公式が読める -->
+<!-- description: ExcelのVLOOKUP関数の使い方を、Microsoftの公式ヘルプをもとに、簡単な表の例で説明します。式の結果はExcel 2016で確認しています。 -->
 <p class="kicker"><a href="{{root}}">公式が読める</a></p>
-<h1>VLOOKUP 関数の公式ヘルプを読む</h1>
+<h1>VLOOKUP関数の使い方</h1>
 
-<h2>ひとことで言うと</h2>
-<p class="lead">表の左端の列から値を探して、見つかった行の、指定した列の値を持ってくる関数です。</p>
-<p>商品コードから単価を出す、社員番号から名前を出す、といった時に使います。</p>
-<p>VLOOKUP の公式ヘルプは、言葉が難しくて途中で止まりがちです。</p>
-<p>このページでは、公式ヘルプの中身を、ふつうの言葉と1つの例で読み直します。</p>
+<p class="lead">VLOOKUPは、表の左端の列で値を検索し、同じ行にある別の列の値を取り出す関数です。</p>
+<p>商品コードから単価を、社員番号から名前を調べるときなどに使います。</p>
+<p>このページは、Microsoftの公式ヘルプをもとにした解説です。公式ヘルプにない注意点も加えました。式の結果は、{{hi}}にExcel 2016で計算したものです。</p>
 <p><a class="soto" href="https://support.microsoft.com/ja-jp/excel/functions/vlookup-function">公式ヘルプ「VLOOKUP 関数」を開く</a></p>
-<p>式の結果は、Windows 版の Excel 2016 で確かめた物です。新しい版では確かめていません。</p>
 
-<h2>例の表</h2>
-<p>次の表を使います。E2 に商品コードを入れると、F2 に単価が出るようにします。</p>
-{{hyo:rei}}
-<p>E2 には「C-300」と入れてあります。F2 に入れる式は次のとおりです。</p>
-<pre class="shiki"><code>{{f:kihon}}</code></pre>
-<p>結果は {{r:kihon}} です。C-300 の行の、3列目の値が返りました。</p>
+<nav class="mokuji" aria-label="目次">
+<p>目次</p>
+<ul>
+<li><a href="#tsukau">VLOOKUPを使ってみる</a></li>
+<li><a href="#kakikata">式の書き方</a></li>
+<li><a href="#itchi">完全一致と近似一致</a></li>
+<li><a href="#chui">VLOOKUPの注意点</a></li>
+<li><a href="#betsu">別のシートの表から探す</a></li>
+<li><a href="#error">エラーが表示されたとき</a></li>
+<li><a href="#wild">文字の一部で探す</a></li>
+<li><a href="#xlookup">新しいExcelのXLOOKUP関数</a></li>
+</ul>
+</nav>
 
-<h2>4つの引数を読む</h2>
-<p>公式ヘルプの「構文」には、こう書いてあります。</p>
-<pre class="shiki"><code>VLOOKUP(検索値, 範囲, 列番号, [検索の型])</code></pre>
-<p>かっこの中の4つを「引数」と呼びます。例の式に当てはめると、次のようになります。</p>
+<h2 id="tsukau">VLOOKUPを使ってみる</h2>
+<p>A列からC列に、商品の一覧表があります。この表を使って、商品コードから単価を調べます。</p>
+{{hyo:gamen:A-C}}
+<ol>
+<li>E2に、商品コード「C-300」を入力します。</li>
+<li>F2に、次の式を入力します。
+<pre class="shiki"><code>{{f:gamen}}</code></pre></li>
+<li>Enterキーを押すと、F2に{{r:gamen}}と表示されます。</li>
+</ol>
+<p>入力が終わると、同じシートのE列とF列は次のようになります。E1とF1には、見出しを入力してあります。</p>
+{{hyo:gamen:E-F:1-2}}
+<p>F2の{{t:gamen}}は、C-300の行の3列目にある単価です。E2を別の商品コードに書き換えると、F2の単価も変わります。</p>
+
+<h2 id="kakikata">式の書き方</h2>
+<p>VLOOKUPのかっこの中には、4つの項目をカンマで区切って書きます。この項目を「引数（ひきすう）」といいます。</p>
+<pre class="shiki"><code><span class="ku">VLOOKUP(検索値,</span> <span class="ku">範囲,</span> <span class="ku">列番号,</span> <span class="ku">[検索方法])</span></code></pre>
+<p>[ ]で囲んだ4つ目の引数は、省略できます。</p>
+<p>先ほどの式の引数は、次のとおりです。</p>
 <div class="scroll">
 <table class="hyo">
-<thead><tr><th>公式の呼び名</th><th>ふつうの言葉で</th><th>例では</th></tr></thead>
+<thead><tr><th>引数</th><th>指定する内容</th><th>例の式</th></tr></thead>
 <tbody>
-<tr><td>検索値<small>lookup_value</small></td><td>探したい値</td><td><code>E2</code></td></tr>
-<tr><td>範囲<small>table_array</small></td><td>探す表。探したい値は左端の列に置く</td><td><code>A2:C6</code></td></tr>
-<tr><td>列番号<small>col_index_num</small></td><td>表の左から何列目の値を持ってくるか</td><td><code>3</code></td></tr>
-<tr><td>検索の型<small>range_lookup</small></td><td>FALSE はぴったり同じ値だけ。TRUE は近い値でもよい</td><td><code>FALSE</code></td></tr>
+<tr><td>検索値<small>lookup_value</small></td><td>探したい値。この例では商品コード</td><td><code>E2</code></td></tr>
+<tr><td>範囲<small>table_array</small></td><td>値を探す表。検索値は左端の列から探す</td><td><code>A2:C6</code></td></tr>
+<tr><td>列番号<small>col_index_num</small></td><td>表示したい値がある列。範囲の左端を1列目として数える</td><td><code>3</code></td></tr>
+<tr><td>検索方法<small>range_lookup</small></td><td>探し方。FALSEは完全一致、TRUEは近似一致</td><td><code>FALSE</code></td></tr>
 </tbody>
 </table>
 </div>
-<p>公式ヘルプの説明の文には、英語の呼び名も出てきます。</p>
-<p>table_array や「テーブル配列」は範囲の事、lookup_value は検索値の事です。</p>
+<p>引数の日本語の名前は、Excel 2016の表示に合わせています。小さい字の英語は、公式ヘルプに出てくる名前です。公式ヘルプの日本語版にある「テーブル配列」は、範囲のことです。</p>
+<p>式全体を言葉にすると、次のようになります。</p>
+<p class="iikae">E2の値をA2:C6の左端の列から探し、同じ値の行が見つかったら、その行の3列目の値を表示する。</p>
 
-<h2>詰まりやすい所</h2>
+<h2 id="itchi">完全一致と近似一致</h2>
+<p>4つ目の引数「検索方法」には、探し方をFALSEかTRUEで指定します。</p>
+<ul>
+<li>FALSE（完全一致）：検索値と同じ値の行だけを探します。大文字と小文字は区別しません。</li>
+<li>TRUE（近似一致）：左端の列を小さい順（昇順）に並べた表で使います。同じ値がなければ、検索値より小さい値のうち、最も大きい値の行を使います。</li>
+</ul>
+<p>FALSEは0、TRUEは1と書くこともできます。</p>
 
-<h3>4つ目を省くと「近い値でもよい」になる</h3>
-<p>公式ヘルプには、4つ目を省くと TRUE として扱う、とあります。TRUE は「近い値でもよい」という探し方です。</p>
-<p>コードや名前で探す時に省くと、違う行の値が返る事があります。行の並びをばらばらにした表で試します。</p>
+<h3 id="shoryaku">検索方法を省略すると近似一致になる</h3>
+<p>検索方法を省略した場合は、TRUEを指定したのと同じです。商品コードや名前を探す式で省略すると、違う行の値が表示されることがあります。</p>
+<p>下の表は、商品コードが順番に並んでいません。検索方法を省略した式を入力すると、次の結果になります。</p>
 {{hyo:bara}}
 <ul class="tameshi">
-<li><code>{{f:bara_d}}</code><span>結果は {{r:bara_d}}　正しい単価は {{t:bara_d_false}}</span></li>
-<li><code>{{f:bara_b}}</code><span>結果は {{r:bara_b}}　正しい単価は {{t:bara_b_false}}</span></li>
-<li><code>{{f:bara_d_false}}</code><span>結果は {{r:bara_d_false}}　正しい単価は {{t:bara_d_false}}</span></li>
+<li><code>{{f:bara_d}}</code><span>結果は{{r:bara_d}}　正しい単価は{{t:bara_d_false}}</span></li>
+<li><code>{{f:bara_b}}</code><span>結果は{{r:bara_b}}　正しい単価は{{t:bara_b_false}}</span></li>
 </ul>
-<p>1つ目は、エラーにならずに違う値が返っています。</p>
-<p>コードや名前で探す時は、4つ目に FALSE を書いてください。</p>
+<p>1つ目の式の{{t:bara_d}}は、A-100の単価です。エラーにならないので、結果を見ただけでは間違いに気づけません。</p>
+<p>近似一致で正しい結果を出すには、左端の列を小さい順に並べておく必要があります。並んでいない表では、このように違う行の値が表示されたり、エラーになったりします。</p>
+<p>FALSEを指定すると、正しい単価になります。</p>
+<ul class="tameshi">
+<li><code>{{f:bara_d_false}}</code><span>結果は{{r:bara_d_false}}</span></li>
+</ul>
+<p>商品コードや名前で探すときは、検索方法にFALSEを指定します。</p>
 
-<h3>探したい値は表の左端の列に置く</h3>
-<p>VLOOKUP が探すのは、範囲の左端の列だけです。</p>
-<p>例の表で、商品名から単価を出してみます。範囲を A 列から始めると、エラーになります。</p>
-<pre class="shiki"><code>{{f:hidari_ng}}</code></pre>
-<p>結果は {{r:hidari_ng}} です。A 列に「みかん」は無いからです。</p>
-<p>商品名は B 列にあるので、範囲を B 列から始めます。列番号も、B 列を1列目として数え直します。</p>
-<pre class="shiki"><code>{{f:hidari_ok}}</code></pre>
-<p>結果は {{r:hidari_ok}} です。</p>
-<p>左端の列より左にある値は取れません。例の表のままでは、商品名から商品コードは出せません。</p>
-
-<h3>TRUE の使いどころ</h3>
-<p>TRUE は「70点以上なら B」のような、区切りの表で使います。左端の列は、小さい順に並べておきます。</p>
+<h3 id="kinji">近似一致を使う場面</h3>
+<p>近似一致は、「70点以上ならB」のように、数値の範囲で結果を分けたいときに使います。左端の列には、それぞれの評価になる最低の点数を入力し、小さい順に並べます。</p>
 {{hyo:ten}}
 <ul class="tameshi">
-<li><code>{{f:ten_69}}</code><span>結果は {{r:ten_69}}</span></li>
-<li><code>{{f:ten_85}}</code><span>結果は {{r:ten_85}}</span></li>
-<li><code>{{f:ten_89}}</code><span>結果は {{r:ten_89}}</span></li>
-<li><code>{{f:ten_90}}</code><span>結果は {{r:ten_90}}</span></li>
-<li><code>{{f:ten_minus}}</code><span>結果は {{r:ten_minus}}</span></li>
+<li><code>{{f:ten_69}}</code><span>結果は{{r:ten_69}}</span></li>
+<li><code>{{f:ten_85}}</code><span>結果は{{r:ten_85}}</span></li>
+<li><code>{{f:ten_89}}</code><span>結果は{{r:ten_89}}</span></li>
+<li><code>{{f:ten_90}}</code><span>結果は{{r:ten_90}}</span></li>
 </ul>
-<p>公式ヘルプは、TRUE の時は最も近い値を探す、と説明しています。試すと、89 は 90 に近いのに {{t:ten_89}} でした。</p>
-<p>結果の出た4つの式では、探した値を超えない点数のうち、いちばん大きい行が選ばれています。</p>
-<p>表のいちばん小さい点数より小さい値を探すと、{{t:ten_minus}} になりました。</p>
-
-<h3>エラーの読み方</h3>
-<p>公式ヘルプの「よくある問題」の表を、例の表で実際に出してみます。</p>
+<p>近似一致では、検索値以下で最も大きい点数の行が使われます。89の結果は、70の行の{{t:ten_89}}です。</p>
+<p>公式ヘルプには「最も近い値」を検索するとありますが、89に最も近い90は、89を超えているので使われません。</p>
+<p>表の最も小さい点数より小さい数を探すと、エラーになります。</p>
 <ul class="tameshi">
-<li><span>{{r:na}}　探した値が見つからない</span><code>{{f:na}}</code></li>
-<li><span>{{r:ref}}　列番号が、範囲の列の数より大きい</span><code>{{f:ref}}</code></li>
-<li><span>{{r:value}}　列番号が 1 より小さい</span><code>{{f:value}}</code></li>
-<li><span>{{r:name}}　文字を " " で囲んでいない</span><code>{{f:name}}</code></li>
+<li><code>{{f:ten_minus}}</code><span>結果は{{r:ten_minus}}</span></li>
 </ul>
-<p>{{t:value}} の所は、公式ヘルプでは、table_array が 1 未満の時に出ると書かれています。列番号の事として読むと、上の結果と合います。</p>
-<p>{{t:na}} は、値が同じに見える時にも出ます。2つの表で試します。</p>
-<p>1つ目は、番号が文字として入っている表です。A 列の番号は、数値ではなく文字です。</p>
+
+<h2 id="chui">VLOOKUPの注意点</h2>
+<p>VLOOKUPを使うときの注意点は、次の4つです。</p>
+<nav class="mokuji ko" aria-label="注意点の一覧">
+<ul>
+<li><a href="#hidari">探せるのは範囲の左端の列だけ</a></li>
+<li><a href="#kotei">式をコピーするときは範囲を$で固定する</a></li>
+<li><a href="#retsu">表に列を追加したら列番号を直す</a></li>
+<li><a href="#onaji">同じ値が2行あると上の行の値になる</a></li>
+</ul>
+</nav>
+
+<h3 id="hidari">探せるのは範囲の左端の列だけ</h3>
+<p>商品の一覧表で、商品名から単価を調べたいとします。</p>
+{{hyo:rei}}
+<p>範囲をA列から始めると、A列に「みかん」はないのでエラーになります。</p>
+<ul class="tameshi">
+<li><code>{{f:hidari_ng}}</code><span>結果は{{r:hidari_ng}}</span></li>
+</ul>
+<p>商品名はB列にあるので、範囲をB列から始めます。列番号も、B列を1列目として数え直します。</p>
+<ul class="tameshi">
+<li><code>{{f:hidari_ok}}</code><span>結果は{{r:hidari_ok}}</span></li>
+</ul>
+<p>探す列より左にある列の値は、VLOOKUPでは取り出せません。商品名から商品コードを調べたいときは、INDEX関数とMATCH関数を組み合わせます。</p>
+<ul class="tameshi">
+<li><code>{{f:index_match}}</code><span>結果は{{r:index_match}}</span></li>
+</ul>
+<p>MATCHで「みかん」がB2:B6の何番目にあるかを調べ、INDEXでA2:A6の同じ位置にある値を取り出します。</p>
+
+<h3 id="kotei">式をコピーするときは範囲を$で固定する</h3>
+<p>VLOOKUPの式を下の行にコピーすると、範囲も1行ずつ下にずれます。範囲を<code>$A$2:$C$6</code>のように$を付けて書くと、コピーしてもずれません。この書き方を「絶対参照」といいます。</p>
+<p>$は、数式バーで範囲を選んでF4キーを押すと付けられます。</p>
+<p>商品の一覧表の右にあるE2からE5に商品コードを入力し、2行目に入力した式を5行目までコピーします。$のない式と、$を付けた式の結果を比べます。</p>
+{{copy}}
+<p>5行目の式を見ると、$のない式は範囲がA5:C9にずれています。A-100のある2行目が範囲から外れるので、エラーになります。</p>
+<pre class="shiki"><code>{{c:5:nashi_shiki}}</code></pre>
+<p>$を付けた式は、5行目でも範囲が変わりません。</p>
+<pre class="shiki"><code>{{c:5:ari_shiki}}</code></pre>
+<details class="chu">
+<summary>$の付け方についての公式ヘルプの記述</summary>
+<p>公式ヘルプのベスト プラクティスには、「range_lookupに絶対参照を使用する」とあります。range_lookupは、検索方法のことです。</p>
+<p>ただし、理由の欄には、検索する範囲のことが書かれています。$を付けるのは、2つ目の引数「範囲」です。</p>
+</details>
+
+<h3 id="retsu">表に列を追加したら列番号を直す</h3>
+<p>列番号は数字で指定するので、表に列を追加しても自動では変わりません。</p>
+<p>商品の一覧表のB列とC列の間に「産地」の列を追加すると、単価を表示していた式は、産地を表示するようになります。</p>
+{{hyo:sonyu_ato}}
+<ul class="tameshi">
+<li><code>{{f:sonyu_mae}}</code><span>列を追加する前の結果は{{r:sonyu_mae}}</span></li>
+<li><code>{{f:sonyu_ato}}</code><span>列を追加した後の結果は{{r:sonyu_ato}}</span></li>
+</ul>
+<p>式の範囲はA2:D6に広がりましたが、列番号は3のままです。列番号を4に直すと、結果は単価の{{t:sonyu_naoshi}}に戻ります。</p>
+
+<h3 id="onaji">同じ値が2行あると上の行の値になる</h3>
+<p>完全一致で探す場合、検索値と同じ値が2行あると、上にある行の値になります。</p>
+{{hyo:kasanari}}
+<ul class="tameshi">
+<li><code>{{f:kasanari}}</code><span>結果は{{r:kasanari}}</span></li>
+</ul>
+<p>A-100は2行目と4行目にありますが、結果は2行目の単価です。</p>
+
+<h2 id="betsu">別のシートの表から探す</h2>
+<p>表が別のシートにあるときは、範囲の前に「シート名!」を付けます。</p>
+<p>「商品」という名前のシートに商品の一覧表があり、「注文」シートのB2に「C-300」と入力してあるとします。</p>
+{{hyo:betsu}}
+<p>「注文」シートで単価を調べる式は、次のとおりです。</p>
+<ul class="tameshi">
+<li><code>{{f:betsu}}</code><span>結果は{{r:betsu}}</span></li>
+</ul>
+<p>シート名に空白があるときは、シート名を「'」（シングルクォーテーション）で囲みます。シート名が「商品 一覧」の場合は、次のように書きます。</p>
+<ul class="tameshi">
+<li><code>{{f:betsu_kuhaku}}</code><span>結果は{{r:betsu_kuhaku}}</span></li>
+</ul>
+
+<h2 id="error">エラーが表示されたとき</h2>
+<p>VLOOKUPの主なエラーを、原因と式の例で示します。式の例は、商品の一覧表がA1:C6にあり、E2に「C-300」を入力したシートのものです。</p>
+<ul class="tameshi">
+<li><span>{{r:na}}　検索値が、範囲の左端の列にない</span><code>{{f:na}}</code><span>検索値に入力ミスがないか、その値のある行が範囲に入っているかを確認します。値があるのに見つからないときは、数値と文字列の違いと、余分な空白を調べます。</span></li>
+<li><span>{{r:ref}}　列番号が、範囲の列数より大きい</span><code>{{f:ref}}</code><span>範囲は3列なので、列番号を3以下に直します。</span></li>
+<li><span>{{r:value}}　列番号が1より小さい</span><code>{{f:value}}</code><span>列番号を1以上に直します。</span></li>
+<li><span>{{r:name}}　文字列を" "で囲んでいない</span><code>{{f:name}}</code><span>「りんご」を" "で囲みます。</span></li>
+<li><span>{{r:name_kansuu}}　関数名を打ち間違えている</span><code>{{f:name_kansuu}}</code><span>関数名をVLOOKUPに直します。</span></li>
+</ul>
+<details class="chu">
+<summary>#VALUE!と#SPILL!についての公式ヘルプの記述</summary>
+<p>公式ヘルプには、{{t:value}}は「table_array」が1未満の場合に表示されるとあります。table_arrayは範囲のことですが、列番号のことと考えると上の結果と合います。</p>
+<p>公式ヘルプには#SPILL!というエラーも載っていて、検索値にA:Aのような列全体を指定した式が、原因の例に挙げられています。Excel 2016では、同じ指定をしても#SPILL!にはなりません。</p>
+</details>
+
+<h3 id="moji">数値と文字列が混ざっていると#N/Aになる</h3>
+<p>検索値と同じ値が表にあるように見えても、{{t:na}}になることがあります。</p>
+<p>下の表のA列には、社員番号が文字列として入力されています。数値の200で探しても、見つかりません。</p>
 {{hyo:moji}}
 <ul class="tameshi">
-<li><code>{{f:moji_suuchi}}</code><span>結果は {{r:moji_suuchi}}　数値の 200 で探した</span></li>
-<li><code>{{f:moji_moji}}</code><span>結果は {{r:moji_moji}}　" " で囲んで、文字の 200 で探した</span></li>
+<li><code>{{f:moji_suuchi}}</code><span>結果は{{r:moji_suuchi}}　数値の200で探した場合</span></li>
+<li><code>{{f:moji_moji}}</code><span>結果は{{r:moji_moji}}　文字列の"200"で探した場合</span></li>
 </ul>
-<p>2つ目は、A2 の「りんご」の後ろに、空白が1つ入っている表です。見た目では分かりません。</p>
+<p>検索値と表の値を、どちらも数値か、どちらも文字列にそろえます。検索値の後ろに<code>&amp;""</code>を付けると、数値を文字列に変えられます。</p>
+<ul class="tameshi">
+<li><code>{{f:moji_naoshi}}</code><span>結果は{{r:moji_naoshi}}</span></li>
+</ul>
+
+<h3 id="kuhaku">余分な空白があると#N/Aになる</h3>
+<p>下の表のA2には、「りんご」の後ろに空白が1つ入っています。見た目では分かりません。</p>
 {{hyo:kuhaku}}
 <ul class="tameshi">
-<li><code>{{f:kuhaku_ng}}</code><span>結果は {{r:kuhaku_ng}}　空白の分だけ、文字が違う</span></li>
+<li><code>{{f:kuhaku_ng}}</code><span>結果は{{r:kuhaku_ng}}</span></li>
+<li><code>{{f:kuhaku_len}}</code><span>結果は{{r:kuhaku_len}}　A2の文字数</span></li>
+<li><code>{{f:kuhaku_trim}}</code><span>結果は{{r:kuhaku_trim}}　空白を除いた文字数</span></li>
 </ul>
-<p>公式ヘルプも、数値を文字として保存しない事と、余分な空白を取る事を勧めています。</p>
-<p>公式ヘルプには #SPILL! の説明もあります。検索値に列全体を渡した時に出る、という内容です。</p>
-<p>手元の Excel 2016 では、同じ式を入れても #SPILL! にはなりませんでした。新しい版でどう出るかは、確かめていません。</p>
-
-<h3>下にコピーするなら範囲に $ を付ける</h3>
-<p>公式ヘルプの「ベスト プラクティス」に、range_lookup に絶対参照を使う、という行があります。range_lookup は、4つ目の「検索の型」の呼び名です。</p>
-<p>ところが、その行の理由に書かれているのは、探す範囲の話です。このページでは、$ を付けるのは2つ目の「範囲」だと読みました。</p>
-<p>$ を付けて、式をコピーしても場所がずれないようにする書き方を、絶対参照と呼びます。</p>
-<p>例の表で、E2 から E5 に探すコードを並べ、F2 の式を下にコピーして比べます。</p>
-{{copy}}
-<p>$ なしの5行目は、式が次のように変わっていました。範囲が下にずれて、A-100 の行が外れています。</p>
-<pre class="shiki"><code>{{c:5:nashi_shiki}}</code></pre>
-<p>$ を付けた式は、5行目でも範囲が変わりません。</p>
-<pre class="shiki"><code>{{c:5:ari_shiki}}</code></pre>
-
-<h3>文字の一部で探す</h3>
-<p>4つ目が FALSE の時は、検索値に2つの記号が使えます。</p>
-<ul>
-<li>* は、何文字でもよい</li>
-<li>? は、1文字</li>
-</ul>
+<p>「りんご」は3文字なので、A2には余分な文字が1つあると分かります。余分な空白は、LEN関数で文字数を数えると見つけられ、TRIM関数で取り除けます。</p>
+<p>A2の空白を消すと、同じ式で単価が表示されます。</p>
 <ul class="tameshi">
-<li><code>{{f:wild_hoshi}}</code><span>結果は {{r:wild_hoshi}}　「ぶどう」の単価</span></li>
-<li><code>{{f:wild_hatena}}</code><span>結果は {{r:wild_hatena}}　「もも」の単価</span></li>
+<li><code>{{f:kuhaku_naoshi}}</code><span>結果は{{r:kuhaku_naoshi}}</span></li>
 </ul>
-<p>* や ? そのものを探す時は、前に ~ を付けると公式ヘルプにあります。これは手元では試していません。</p>
 
-<h2>新しい Excel には XLOOKUP がある</h2>
-<p>公式ヘルプは、冒頭で XLOOKUP という別の関数を勧めています。</p>
-<p>公式ヘルプの説明を読むと、このページで見た「左端の列の決まり」と「4つ目の書き忘れ」で困りにくい関数のようです。</p>
-<p>XLOOKUP の公式ヘルプには、Excel 2016 と Excel 2019 では使えないとあります。手元の Excel 2016 でも {{r:xlookup}} になり、試せていません。</p>
+<h3 id="ifna">#N/Aの代わりに「該当なし」と表示する</h3>
+<p>{{t:na}}の代わりに別の文字を表示するには、VLOOKUPの式をIFNA関数で囲みます。</p>
+<ul class="tameshi">
+<li><code>{{f:ifna}}</code><span>結果は{{r:ifna}}</span></li>
+</ul>
+<p>「該当なし」を""に変えると、何も表示されません。</p>
+<p>IFERROR関数でも同じように書けます。ただし、IFERRORは{{t:na}}以外のエラーも「該当なし」に変えるので、列番号を間違えていても分かりません。</p>
+
+<h2 id="wild">文字の一部で探す</h2>
+<p>検索方法がFALSEで、検索値が文字列のときは、検索値に「ワイルドカード」という記号を使えます。文字の一部だけを指定して探したいときに使います。</p>
+<ul>
+<li>「*」（アスタリスク）：文字数を問わず、どんな文字列にも一致します。</li>
+<li>「?」（疑問符）：どんな1文字にも一致します。</li>
+</ul>
+<p>商品の一覧表の商品名を、ワイルドカードで探した例です。</p>
+{{hyo:rei:B-C}}
+<ul class="tameshi">
+<li><code>{{f:wild_hoshi}}</code><span>結果は{{r:wild_hoshi}}　「ぶどう」に一致</span></li>
+<li><code>{{f:wild_hatena}}</code><span>結果は{{r:wild_hatena}}　「もも」に一致</span></li>
+</ul>
+<p>「*」や「?」そのものを探すときは、前に「~」（チルダ）を付けて、<code>"~*"</code>のように書きます。</p>
+
+<h2 id="xlookup">新しいExcelのXLOOKUP関数</h2>
+<p>新しいExcelには、XLOOKUPという関数があります。公式ヘルプは、VLOOKUPの改良版として、XLOOKUPを使うように勧めています。</p>
+<p>公式ヘルプによると、XLOOKUPは、取り出したい列が探す列の左右どちらにあっても使えます。一致の種類を指定しなければ、完全一致になります。</p>
+<p>ただし、Excel 2016とExcel 2019では使えません。Excel 2016でXLOOKUPの式を入力すると、{{r:xlookup}}になります。</p>
 <p><a class="soto" href="https://support.microsoft.com/ja-jp/excel/functions/xlookup-function">公式ヘルプ「XLOOKUP 関数」を開く</a></p>
 
 <details>
-<summary>このページの確かめ方</summary>
+<summary>このページの確認環境</summary>
 <ul>
-<li>読んだのは、Microsoft サポートの「VLOOKUP 関数」の日本語版と英語版です。読んだ日は {{hi}} です。</li>
-<li>式と結果は、同じ日に Windows 版の Excel 2016 で計算しました。</li>
-<li>製品は {{excel.seihin}}、バージョンは {{excel.version}}、ビルドは {{excel.build}} です。</li>
-<li>XLOOKUP の無い版です。新しい版では、結果や表示が変わる事があります。</li>
-<li>公式ヘルプの文章は写していません。引いたのは、構文と、引数の呼び名と、見出しの短い言葉だけです。</li>
+<li>式の結果は、{{hi}}にWindows版のExcel 2016で計算したものです。</li>
+<li>製品は{{excel.seihin}}、バージョンは{{excel.version}}、ビルドは{{excel.build}}です。</li>
+<li>新しいバージョンのExcelでは確認していません。結果や表示が異なることがあります。</li>
+<li>参考にした公式ヘルプは、Microsoftサポートの「VLOOKUP 関数」「XLOOKUP 関数」「相対参照、絶対参照、複合参照を切り替える」です。{{yonda_hi}}に確認しました。</li>
+<li>IFNA、INDEXとMATCH、LENなど、公式ヘルプの「VLOOKUP 関数」にない内容は、上のExcelで計算した結果をもとに書いています。</li>
+<li>公式ヘルプの文章は転載していません。引用しているのは、構文、引数の名前、見出しなどの短い語句だけです。</li>
 </ul>
 </details>
