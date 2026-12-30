@@ -1,0 +1,39 @@
+/* サポート終了日の一覧・Microsoft 365の変更予定だけで使う見た目。色は style.css の変数を使う。 */
+.kakunin { color: var(--usui); }
+.oshirase { padding: 10px 14px; border-left: 4px solid #b45309; background: #fff7ed; }
+
+/* 終了日の行：1段目に名前と残りの日数、2段目に日付 */
+.kigen { list-style: none; padding-left: 0; }
+.kigen li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0 12px;
+  margin: 0;
+  padding: 6px 0 8px;
+  border-bottom: 1px solid var(--sen);
+}
+.kigen a { display: inline-block; min-height: 40px; padding: 6px 0; overflow-wrap: anywhere; }
+.kigen .hi { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0 10px; }
+.kigen .shurui { color: var(--usui); }
+.kigen .chusha { grid-column: 1 / -1; color: var(--usui); }
+.kigen .chusha a { display: block; width: fit-content; }
+
+/* 残りの日数 */
+.ato { padding: 0 8px; border-radius: 4px; background: var(--men); font-weight: 700; white-space: nowrap; }
+.ato:empty { display: none; }
+.ato.sumi { background: #e4e4e7; color: #3f3f46; }
+.ato.chikai { background: #fff4d6; color: #6b4300; }
+.ato.sugu { background: var(--err-men); color: var(--err); }
+
+/* 変更の予定の行 */
+.yotei { list-style: none; padding-left: 0; }
+.yotei li { margin: 0; padding: 10px 0 12px; border-bottom: 1px solid var(--sen); }
+.yotei p { margin: 0; }
+.yotei .atama { display: flex; flex-wrap: wrap; align-items: center; gap: 0 10px; }
+.moto { display: block; width: fit-content; min-height: 40px; padding: 6px 0; }
+main p > a, details li > a { display: inline-block; padding: 6px 0; }
+.joutai { padding: 0 8px; border-radius: 4px; background: var(--men); border: 1px solid var(--sen); line-height: 1.6; }
+.joutai.junji { background: var(--kekka-men); border-color: #b7dfc7; color: var(--kekka); }
+.joutai.sumi { background: #e8f0fe; border-color: #c3d7fb; color: #174ea6; }
+.joutai.yame { background: var(--err-men); border-color: #f3c9c9; color: var(--err); }

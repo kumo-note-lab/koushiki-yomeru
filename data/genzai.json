@@ -1,0 +1,776 @@
+{
+ "toru": "2026-12-30 13:46",
+ "kigen": {
+  "office2024": "2029-10-09",
+  "officeltsc2024": "2029-10-09",
+  "office2021": "2026-10-13",
+  "excel2019": "2025-10-14",
+  "excel2016": "2025-10-14",
+  "w11_26h2_hp": "2028-10-10",
+  "w11_25h2_hp": "2027-10-12",
+  "w11_24h2_hp": "2026-10-13",
+  "w11_26h2_e": "2029-10-09",
+  "w11_25h2_e": "2028-10-10",
+  "w11_24h2_e": "2027-10-12",
+  "w11_23h2_e": "2026-11-10",
+  "w11ltsc2024": "2029-10-09",
+  "w10ltsc2021": "2027-01-12",
+  "w10ltsc2019": "2029-01-09",
+  "w10ltsb2016": "2026-10-13",
+  "w10_22h2": "2025-10-14",
+  "ws2016": "2027-01-12",
+  "ws2019": "2029-01-09",
+  "ws2022": "2031-10-14",
+  "ws2025": "2034-11-14",
+  "sql2016": "2026-07-14",
+  "sql2017": "2027-10-12",
+  "sql2019": "2030-01-08",
+  "sql2022": "2033-01-11",
+  "sql2025": "2036-01-06",
+  "sp2019": "2026-07-14",
+  "ex2019": "2025-10-14",
+  "rdspg18": "2031-02-28",
+  "rdspg17": "2030-02-28",
+  "rdspg16": "2029-02-28",
+  "rdspg15": "2028-02-29",
+  "rdspg14": "2027-02-28",
+  "rdspg13": "2026-02-28",
+  "aurpg18": "2031-02-28",
+  "aurpg17": "2030-02-28",
+  "aurpg16": "2029-02-28",
+  "aurpg15": "2028-02-29",
+  "aurpg14": "2027-02-28",
+  "aurpg13": "2026-02-28",
+  "aurmy3": "2028-04-30",
+  "rdsmy80": "2026-07-31",
+  "rdsmy84": "2029-07-31",
+  "rdsmy97": "2031-07-31",
+  "ecredis6": "2027-01-31",
+  "ecredis5": "2026-01-31",
+  "ecredis4": "2026-01-31",
+  "eks137": "2027-12-01",
+  "eks136": "2027-08-02",
+  "eks135": "2027-03-27",
+  "eks134": "2026-12-02",
+  "eks134x": "2027-12-02",
+  "eks133x": "2027-07-29",
+  "eks132x": "2027-03-23",
+  "lambda_nodejs26x": "2029-04-30",
+  "lambda_nodejs24x": "2028-04-30",
+  "lambda_nodejs22x": "2027-05-30",
+  "lambda_python315": "2029-06-30",
+  "lambda_python314": "2029-06-30",
+  "lambda_python313": "2029-06-30",
+  "lambda_python312": "2028-10-31",
+  "lambda_python311": "2027-06-30",
+  "lambda_java25": "2029-06-30",
+  "lambda_java21": "2029-06-30",
+  "lambda_java17al2023": "2029-06-30",
+  "lambda_java11al2023": "2029-06-30",
+  "lambda_java8al2023": "2029-06-30",
+  "lambda_java17": "2027-06-30",
+  "lambda_java11": "2027-06-30",
+  "lambda_java8al2": "2027-06-30",
+  "lambda_dotnet10": "2028-11-14",
+  "lambda_ruby40": "2029-03-31",
+  "lambda_ruby34": "2028-03-31",
+  "lambda_ruby33": "2027-03-31",
+  "lambda_providedal2023": "2029-06-30",
+  "lambda_python39": "2025-12-15",
+  "lambda_ruby32": "2026-03-31",
+  "lambda_nodejs20x": "2026-04-30",
+  "lambda_providedal2": "2026-07-31",
+  "lambda_python310": "2026-10-31",
+  "lambda_dotnet8": "2026-11-10",
+  "al2": "2026-06-30",
+  "al2023": "2029-06-30"
+ },
+ "chigau": [],
+ "atarashii": [],
+ "m365": {
+  "577745": {
+   "dai": "Excel: Get and transform data with Copilot in Excel",
+   "tsuki": "2026-10",
+   "joutai": "Rolling out",
+   "koushin": "2026-10-26"
+  },
+  "492622": {
+   "dai": "Microsoft 365: The Next Generation of File & Folder Sharing",
+   "tsuki": "2026-10",
+   "joutai": "Rolling out",
+   "koushin": "2026-10-07"
+  },
+  "496370": {
+   "dai": "Excel: Formula completion with Copilot in Excel",
+   "tsuki": "2025-09",
+   "joutai": "Rolling out",
+   "koushin": "2026-02-03"
+  },
+  "580889": {
+   "dai": "Microsoft Copilot (Microsoft 365): The more you use Copilot in Office the better it gets",
+   "tsuki": "2026-11",
+   "joutai": "In development",
+   "koushin": "2026-11-24"
+  },
+  "560531": {
+   "dai": "Excel: Summarize text columns with Copilot",
+   "tsuki": "2026-07",
+   "joutai": "In development",
+   "koushin": "2026-06-15"
+  },
+  "489826": {
+   "dai": "Microsoft Copilot (Microsoft 365): See a summary from Copilot of the latest changes and comments in the Word, Excel, and PowerPoint backstage view.",
+   "tsuki": "2026-06",
+   "joutai": "In development",
+   "koushin": "2026-04-13"
+  },
+  "557564": {
+   "dai": "Microsoft Copilot (Microsoft 365): Local file support for Agent Mode in Excel",
+   "tsuki": "2026-03",
+   "joutai": "In development",
+   "koushin": "2026-02-20"
+  },
+  "567466": {
+   "dai": "Microsoft Teams: Teams events attendance and engagement report policy",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-11-30"
+  },
+  "582565": {
+   "dai": "Microsoft Teams: Spot network issues before your Teams event with expanded support for 1080p resolution",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-08"
+  },
+  "582700": {
+   "dai": "Microsoft Teams: Explicit Consent now covers Copilot for phone participants (PSTN)",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-08"
+  },
+  "559605": {
+   "dai": "Microsoft Teams: Improved organization for muted and meeting chats",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-11-05"
+  },
+  "573156": {
+   "dai": "Microsoft Teams: Start side conversations during meetings",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-01"
+  },
+  "582951": {
+   "dai": "Microsoft Teams: Refresh your deck without resharing",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-15"
+  },
+  "571387": {
+   "dai": "Microsoft Teams: Pop out sign language interpreter meeting video for continuous visibility",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-11-20"
+  },
+  "581719": {
+   "dai": "Microsoft Teams: Share reactions at events with up to 100,000 attendees",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-11-30"
+  },
+  "581727": {
+   "dai": "Microsoft Teams: Share key moments from your large events with Event Highlights",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-09"
+  },
+  "581893": {
+   "dai": "Microsoft Teams: Set and manage meeting timers in Teams Rooms on Windows",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-11-21"
+  },
+  "566700": {
+   "dai": "Microsoft Teams: IntelliFrame people labels in Teams Rooms on Windows",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-10-15"
+  },
+  "582104": {
+   "dai": "Microsoft Copilot (Microsoft 365): Add Microsoft 365 Copilot to Teams workflows",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-09"
+  },
+  "582564": {
+   "dai": "Microsoft Teams: Generate workflow field values with AI",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-08"
+  },
+  "572674": {
+   "dai": "Microsoft Teams: Work IQ Real Time Transcription for Meetings and Calls",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-11-17"
+  },
+  "579860": {
+   "dai": "Microsoft Teams: Tenant policy controls who can record and transcribe",
+   "tsuki": "2026-12",
+   "joutai": "Rolling out",
+   "koushin": "2026-12-18"
+  },
+  "559609": {
+   "dai": "Microsoft Teams: Audio announcement for recording and transcription",
+   "tsuki": "2026-12",
+   "joutai": "Rolling out",
+   "koushin": "2026-12-16"
+  },
+  "577543": {
+   "dai": "Microsoft Teams: Explicit consent for recording & transcription in one-to-one PSTN calls",
+   "tsuki": "2026-12",
+   "joutai": "Rolling out",
+   "koushin": "2026-12-04"
+  },
+  "574362": {
+   "dai": "Microsoft Teams: Pro Management portal Analytics & Reports Design Refresh",
+   "tsuki": "2026-12",
+   "joutai": "Rolling out",
+   "koushin": "2026-12-08"
+  },
+  "574094": {
+   "dai": "Microsoft Teams: View files and conversations side by side",
+   "tsuki": "2026-12",
+   "joutai": "Rolling out",
+   "koushin": "2026-12-04"
+  },
+  "577176": {
+   "dai": "Microsoft Teams: Decline a call with a message on Mobile",
+   "tsuki": "2026-12",
+   "joutai": "Rolling out",
+   "koushin": "2026-12-08"
+  },
+  "578860": {
+   "dai": "Microsoft Teams: Manage call groups on Mobile",
+   "tsuki": "2026-12",
+   "joutai": "Rolling out",
+   "koushin": "2026-12-08"
+  },
+  "579864": {
+   "dai": "Microsoft Teams: Focus on the conversation while Facilitator in Teams mobile takes the notes, now with speaker attribution",
+   "tsuki": "2026-12",
+   "joutai": "Rolling out",
+   "koushin": "2026-12-16"
+  },
+  "581720": {
+   "dai": "Microsoft Teams: Raise your hand to speak up at large events with up to 100,000 attendees",
+   "tsuki": "2026-12",
+   "joutai": "Rolling out",
+   "koushin": "2026-12-04"
+  },
+  "80239": {
+   "dai": "Microsoft Teams: Two presenters can share their screens or windows simultaneously in meetings",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-02"
+  },
+  "476488": {
+   "dai": "Microsoft Teams: Ability to separate out the Townhall attendee invites",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-09"
+  },
+  "502520": {
+   "dai": "Microsoft Teams: New sharing panel in meetings - improved content discovery and ease of sharing",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-01"
+  },
+  "558341": {
+   "dai": "Microsoft Teams: Facilitator detects and answers questions",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-11"
+  },
+  "558933": {
+   "dai": "Microsoft Teams: AI-generated meeting memory for knowledge retention (formerly AI-generated meeting archive)",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-09"
+  },
+  "564969": {
+   "dai": "Microsoft Teams: Enhanced IntelliFrame with AI data channel for intelligent cameras",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-04"
+  },
+  "568067": {
+   "dai": "Microsoft Teams: See more messages on mobile",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-11-11"
+  },
+  "568936": {
+   "dai": "Microsoft Teams: Facilitator Can Join Channel Meetings",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-10-20"
+  },
+  "569420": {
+   "dai": "Microsoft Teams: Coordinated meetings support on Teams Rooms on Android",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-09"
+  },
+  "570427": {
+   "dai": "Microsoft Teams: Meeting Shared Files",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-09"
+  },
+  "570846": {
+   "dai": "Microsoft Teams: Express face enrollment",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-11-13"
+  },
+  "574110": {
+   "dai": "Microsoft Teams: Events now support up to 20,000 registrations, making it easier to reach and engage larger audiences at scale",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-11"
+  },
+  "576199": {
+   "dai": "Microsoft Teams: Expanded Markdown support in Microsoft Teams",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-17"
+  },
+  "576711": {
+   "dai": "Microsoft Teams: AI Interpreter for Teams Events",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-11"
+  },
+  "577399": {
+   "dai": "Microsoft Teams: Enhanced Copilot and AI controls for meetings",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-11"
+  },
+  "579184": {
+   "dai": "Microsoft Teams: Multiple screen shares\nin Teams Rooms on Windows",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-10"
+  },
+  "579890": {
+   "dai": "Microsoft Teams: Pick up where you left off in channels on desktop",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-11-20"
+  },
+  "580443": {
+   "dai": "Microsoft Teams: Voice phishing detection for external calls",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-17"
+  },
+  "580870": {
+   "dai": "Microsoft Teams: New VDI solution for Omnissa on Mac",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-11-17"
+  },
+  "580886": {
+   "dai": "Microsoft Teams: Open and collaborate on Pages in Teams",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-02"
+  },
+  "582049": {
+   "dai": "Microsoft Teams: Pause and update your content privately before resuming screen share",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-15"
+  },
+  "582050": {
+   "dai": "Microsoft Teams: External bot detection and activity reports in Admin Center",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-11-26"
+  },
+  "582103": {
+   "dai": "Microsoft Teams: See two shared screens side by side in Teams Rooms",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-09"
+  },
+  "582255": {
+   "dai": "Planner: Custom templates in shared and private channels in Microsoft Teams",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-01"
+  },
+  "582563": {
+   "dai": "Microsoft Teams: My Teams chat files is now a special folder in OneDrive",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-23"
+  },
+  "577901": {
+   "dai": "Microsoft Teams: Activity in other accounts and orgs improvements",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-15"
+  },
+  "581892": {
+   "dai": "Microsoft Teams: Make hybrid meetings feel like everyone's in the room",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-11-30"
+  },
+  "581965": {
+   "dai": "Microsoft Teams: Improved device settings experience on Teams Rooms on Android",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-08"
+  },
+  "582052": {
+   "dai": "Microsoft Teams: Share HDMI content on both room displays outside of meetings",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-09"
+  },
+  "583104": {
+   "dai": "Microsoft Teams: Build workflows from scratch with natural language in Teams Workflows",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-11"
+  },
+  "573706": {
+   "dai": "Microsoft Teams: External presenter support for event group chat",
+   "tsuki": "2027-03",
+   "joutai": "In development",
+   "koushin": "2026-12-11"
+  },
+  "580451": {
+   "dai": "Microsoft Teams: Configure a list of allowed external meeting notetaker bots for your Teams meetings",
+   "tsuki": "2027-03",
+   "joutai": "In development",
+   "koushin": "2026-12-04"
+  },
+  "582831": {
+   "dai": "Microsoft Teams: Drag and Drop Video Participants in a meeting",
+   "tsuki": "2027-03",
+   "joutai": "In development",
+   "koushin": "2026-12-10"
+  },
+  "582982": {
+   "dai": "Microsoft Teams: Detect third-party applications capturing Teams meeting audio",
+   "tsuki": "2027-03",
+   "joutai": "In development",
+   "koushin": "2026-12-15"
+  },
+  "561490": {
+   "dai": "Microsoft Teams: Connect Teams meeting to existing Planner Plans",
+   "tsuki": "2027-03",
+   "joutai": "In development",
+   "koushin": "2026-12-11"
+  },
+  "571296": {
+   "dai": "Microsoft Teams: Turn meeting discussions into PowerPoint presentations with Facilitator",
+   "tsuki": "2027-03",
+   "joutai": "In development",
+   "koushin": "2026-12-17"
+  },
+  "579185": {
+   "dai": "Outlook: Keep folder sharing within your organization's policies",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-11-11"
+  },
+  "529851": {
+   "dai": "Outlook: Enriching profile cards with custom, organization-specific properties",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-11-06"
+  },
+  "582585": {
+   "dai": "Outlook: Custom MailTips",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-04"
+  },
+  "580444": {
+   "dai": "Outlook: Share Availability",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-11-17"
+  },
+  "577546": {
+   "dai": "Outlook: Mark as read improvements",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-15"
+  },
+  "583235": {
+   "dai": "Outlook: Select a range of cells in a table column in received email on Outlook on the web and new Outlook for Windows",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-29"
+  },
+  "557675": {
+   "dai": "Outlook: Share Word, Excel, and PowerPoint local files via the new Outlook for Windows",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-11-05"
+  },
+  "583068": {
+   "dai": "Outlook: Status bar in Outlook for Windows and web",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-16"
+  },
+  "579189": {
+   "dai": "Outlook: Expand or collapse all accounts at once",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-09"
+  },
+  "582703": {
+   "dai": "Outlook: Prepare with Copilot from a Meeting Invitation",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-04"
+  },
+  "582580": {
+   "dai": "Outlook: Quick Actions for Calendar Events",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-29"
+  },
+  "582705": {
+   "dai": "Outlook: Calendar Lock Screen Widget for iOS",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-04"
+  },
+  "567006": {
+   "dai": "Outlook: Improvements to Save Contacts on iPhone and iPad",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-07-02"
+  },
+  "570069": {
+   "dai": "Outlook: Offline settings \"Days of email to save\" admin policy",
+   "tsuki": "2026-12",
+   "joutai": "In development",
+   "koushin": "2026-12-02"
+  },
+  "570440": {
+   "dai": "Outlook: Inline chat for email drafting",
+   "tsuki": "2026-12",
+   "joutai": "In development",
+   "koushin": "2026-11-05"
+  },
+  "579897": {
+   "dai": "Outlook: Copilot Chat Sheet UX Update for Mobile",
+   "tsuki": "2026-12",
+   "joutai": "In development",
+   "koushin": "2026-11-12"
+  },
+  "579186": {
+   "dai": "Outlook: Sort your subfolders from A to Z",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-11-11"
+  },
+  "579187": {
+   "dai": "Outlook: Keep folders expanded when you restart Outlook",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-11-11"
+  },
+  "579188": {
+   "dai": "Outlook: Remember your online archive folder pane state",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-11-11"
+  },
+  "579190": {
+   "dai": "Outlook: More visibility into usage for recoverable items storage",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-11-11"
+  },
+  "580885": {
+   "dai": "Outlook: Add Custom Flag Descriptions for Clearer Follow-Ups",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-11-24"
+  },
+  "583626": {
+   "dai": "SharePoint: Target news notifications to a specific audience",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-18"
+  },
+  "560541": {
+   "dai": "SharePoint: Governance Hub for Site Owners",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-16"
+  },
+  "583886": {
+   "dai": "SharePoint: AI-powered workflows",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-23"
+  },
+  "575298": {
+   "dai": "SharePoint: Agent chat web part",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-10-13"
+  },
+  "583106": {
+   "dai": "Microsoft Copilot (Microsoft 365): Polished HTML reports by default in SharePoint",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-10"
+  },
+  "573699": {
+   "dai": "SharePoint: Advanced Management - Inactive files policy",
+   "tsuki": "2026-12",
+   "joutai": "In development",
+   "koushin": "2026-10-05"
+  },
+  "567009": {
+   "dai": "SharePoint: Create new workflows with Copilot in SharePoint",
+   "tsuki": "2026-12",
+   "joutai": "In development",
+   "koushin": "2026-07-09"
+  },
+  "576708": {
+   "dai": "Microsoft Copilot (Microsoft 365): SharePoint Site Builder",
+   "tsuki": "2026-12",
+   "joutai": "In development",
+   "koushin": "2026-10-26"
+  },
+  "578879": {
+   "dai": "SharePoint: Lists - Refreshed user experience",
+   "tsuki": "2026-12",
+   "joutai": "In development",
+   "koushin": "2026-11-17"
+  },
+  "581865": {
+   "dai": "SharePoint: Organization-wide page templates",
+   "tsuki": "2026-12",
+   "joutai": "In development",
+   "koushin": "2026-11-25"
+  },
+  "571399": {
+   "dai": "Microsoft 365: Expiration for access on sharing main links",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-11-04"
+  },
+  "581730": {
+   "dai": "SharePoint: SharePoint setting modernization",
+   "tsuki": "2027-03",
+   "joutai": "In development",
+   "koushin": "2026-12-08"
+  },
+  "582729": {
+   "dai": "Microsoft Copilot (Microsoft 365): Choose the AI model and reasoning effort in SharePoint and OneDrive",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-12-15"
+  },
+  "578856": {
+   "dai": "OneDrive: Respond to access requests directly in the Share dialog",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-11-03"
+  },
+  "557563": {
+   "dai": "OneDrive: Improved max path error experience on desktop",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-10-27"
+  },
+  "576276": {
+   "dai": "OneDrive: PDF annotation for sensitivity-label protected PDFs in OneDrive/SharePoint web viewer",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-10-15"
+  },
+  "573696": {
+   "dai": "SharePoint: Copilot Search in SharePoint and OneDrive",
+   "tsuki": "2027-01",
+   "joutai": "In development",
+   "koushin": "2026-10-15"
+  },
+  "560549": {
+   "dai": "OneDrive: Sync Support for up to 1 million items on Windows",
+   "tsuki": "2026-12",
+   "joutai": "In development",
+   "koushin": "2026-04-22"
+  },
+  "573697": {
+   "dai": "OneDrive: Presentation mode for PDFs in the iOS app on iPad",
+   "tsuki": "2026-12",
+   "joutai": "Rolling out",
+   "koushin": "2026-12-15"
+  },
+  "582960": {
+   "dai": "OneDrive: Add blank pages, reorder and delete pages in PDFs on iOS devices",
+   "tsuki": "2027-02",
+   "joutai": "In development",
+   "koushin": "2026-12-11"
+  },
+  "578910": {
+   "dai": "OneDrive: Command-line tool for the OneDrive sync app",
+   "tsuki": "2027-03",
+   "joutai": "In development",
+   "koushin": "2026-11-05"
+  }
+ },
+ "nai": [],
+ "naosu": [],
+ "kazu": {
+  "excel": {
+   "2026-12": 0,
+   "2027-01": 0,
+   "2027-02": 0,
+   "2027-03": 0
+  },
+  "teams": {
+   "2026-12": 9,
+   "2027-01": 15,
+   "2027-02": 30,
+   "2027-03": 6
+  },
+  "outlook": {
+   "2026-12": 3,
+   "2027-01": 14,
+   "2027-02": 5,
+   "2027-03": 0
+  },
+  "sharepoint": {
+   "2026-12": 5,
+   "2027-01": 9,
+   "2027-02": 1,
+   "2027-03": 1
+  },
+  "onedrive": {
+   "2026-12": 2,
+   "2027-01": 5,
+   "2027-02": 2,
+   "2027-03": 1
+  }
+ },
+ "matsu": [],
+ "road": 2426
+}
