@@ -151,7 +151,7 @@ def sheet_table(rows, moji_retsu=(), ate=(), retsu=None, gyo=None):
 
 def copy_table(rows):
     out = ['<div class="scroll">', '<table class="hyo">',
-           '<thead><tr><th>行</th><th>E列</th><th>$なし</th><th>$あり</th></tr></thead>', '<tbody>']
+           '<thead><tr><th>行</th><th>E列</th><th>F列（$なし）</th><th>G列（$あり）</th></tr></thead>', '<tbody>']
     for c in rows:
         out.append('<tr><td>%d</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (
             c['gyo'], html.escape(c['code']), kekka_span(c['nashi']), kekka_span(c['ari'])))
