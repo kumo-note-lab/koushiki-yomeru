@@ -1,5 +1,5 @@
 {
- "toru": "2026-12-30 16:29",
+ "toru": "2026-12-31 10:10",
  "kigen": {
   "office2024": "2029-10-09",
   "officeltsc2024": "2029-10-09",
@@ -414,9 +414,9 @@
   },
   "582563": {
    "dai": "Microsoft Teams: My Teams chat files is now a special folder in OneDrive",
-   "tsuki": "2027-02",
+   "tsuki": "2027-03",
    "joutai": "In development",
-   "koushin": "2026-12-23"
+   "koushin": "2026-12-30"
   },
   "577901": {
    "dai": "Microsoft Teams: Activity in other accounts and orgs improvements",
@@ -749,8 +749,8 @@
   "teams": {
    "2026-12": 9,
    "2027-01": 15,
-   "2027-02": 30,
-   "2027-03": 6
+   "2027-02": 29,
+   "2027-03": 7
   },
   "outlook": {
    "2026-12": 3,

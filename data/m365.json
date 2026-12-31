@@ -66,7 +66,7 @@
   {"id": 582050, "seihin": "teams", "yonda": "2026-12-30", "kaki": "auto", "kanri": true, "ja": "自分の組織で開いた会議やイベントについて、外部のボットの検出と参加の記録を、管理センターで確認できるようになります。", "moto": "53ba269fa118"},
   {"id": 582103, "seihin": "teams", "yonda": "2026-12-30", "kaki": "auto", "ja": "Android版のTeams Roomsで、共有された2つの画面を並べて表示できるようになります。Teams Rooms Proが必要です。", "moto": "acee36ac4899"},
   {"id": 582255, "seihin": "teams", "yonda": "2026-12-30", "kaki": "auto", "ja": "TeamsのPlannerで、共有チャネルと非公開チャネルでもカスタムテンプレートを使えるようになります。テンプレートを作って公開したり、公開済みのものを再利用したりできます。", "moto": "6499ed81fae6"},
-  {"id": 582563, "seihin": "teams", "yonda": "2026-12-30", "kaki": "auto", "ja": "Teamsのチャットで共有したファイルが入るOneDriveのフォルダーの名前を、自由に変えられるようになります。", "moto": "170c06bada24"},
+  {"id": 582563, "seihin": "teams", "yonda": "2026-12-31", "kaki": "auto", "moto": "ee9b20d61201", "hatsu": "2026-12-30", "ja": "Teamsのチャットで共有したファイルが入るOneDriveのフォルダーの名前を、自由に変えられるようになります。"},
   {"id": 577901, "seihin": "teams", "yonda": "2026-12-30", "kaki": "auto", "ja": "他のアカウントや組織のチャットやチャネルの動きを、メインのTeamsウィンドウで確認できます。テナントを切り替えずに開けます。", "moto": "e791955919a3"},
   {"id": 581892, "seihin": "teams", "yonda": "2026-12-30", "kaki": "auto", "kanri": true, "ja": "Android版Teams RoomsのCloud IntelliFrameを使う会議で、顔を登録した人が参加者一覧に追加されます。組織の顔認識のポリシーとTeams Rooms Proが必要です。", "moto": "f112f42ce12f"},
   {"id": 581965, "seihin": "teams", "yonda": "2026-12-30", "kaki": "auto", "kanri": true, "ja": "Android版Teams Roomsの本体にある管理者向け設定画面で、情報の並びや画面の行き来が見直されます。", "moto": "573ee81efb4a"},
