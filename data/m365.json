@@ -78,6 +78,7 @@
   {"id": 582982, "seihin": "teams", "yonda": "2026-12-30", "kaki": "auto", "kanri": true, "ja": "参加者の端末で、Teams会議の音声を取り込むサードパーティ製アプリを検出する機能を、管理者が有効にできるようになります。", "moto": "acc198c69373"},
   {"id": 561490, "seihin": "teams", "yonda": "2026-12-30", "kaki": "auto", "ja": "Teams会議を、既存のPlannerのプランにつなげられるようになります。複数の会議のタスクを、1つのプランで管理できます。", "moto": "c0d201be8c99"},
   {"id": 571296, "seihin": "teams", "yonda": "2026-12-30", "kaki": "auto", "ja": "会議での発言、チャット、共有ファイルをもとに、AIのFacilitatorがPowerPointの資料を作れるようになります。", "moto": "2bcb8f53c455"},
+  {"id": 566523, "seihin": "teams", "yonda": "2027-01-01", "kaki": "auto", "moto": "7992ddca64bd", "ja": "AIのFacilitatorに、毎回メンションしなくても続けて話しかけられるようになります。"},
   {"id": 579185, "seihin": "outlook", "yonda": "2026-12-30", "kanri": true, "ja": "新しいOutlookとWeb版で、フォルダーの共有の「既定」と「匿名」のアクセス許可に、組織の制限が反映されます。制限があるときは、利用者は変更できません。", "moto": "aab605ebb7aa"},
   {"id": 529851, "seihin": "outlook", "yonda": "2026-12-30", "kanri": true, "ja": "Web版のOutlookで、プロフィールカードに、人事システムの情報など、組織独自の項目を加えられるようになります。", "moto": "96fc8bac94b1"},
   {"id": 582585, "seihin": "outlook", "yonda": "2026-12-30", "kanri": true, "ja": "Exchange Onlineで設定した組織独自のメールヒントが、スマートフォン版のOutlookにも表示されます。", "moto": "b32fc1206133"},
